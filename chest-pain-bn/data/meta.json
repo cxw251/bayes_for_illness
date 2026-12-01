@@ -1,0 +1,72 @@
+{
+  "source": "C:\\5\\my_knowledge_lab\\ddxplus-raw\\ddxplus-raw",
+  "classes": [
+    {
+      "en": "Possible NSTEMI / STEMI",
+      "zh": "急性冠脉综合征（NSTEMI/STEMI）"
+    },
+    {
+      "en": "Unstable angina",
+      "zh": "不稳定型心绞痛"
+    },
+    {
+      "en": "Stable angina",
+      "zh": "稳定型心绞痛"
+    },
+    {
+      "en": "Pericarditis",
+      "zh": "急性心包炎"
+    },
+    {
+      "en": "Myocarditis",
+      "zh": "心肌炎"
+    },
+    {
+      "en": "Pulmonary embolism",
+      "zh": "肺栓塞"
+    },
+    {
+      "en": "Spontaneous pneumothorax",
+      "zh": "自发性气胸"
+    },
+    {
+      "en": "GERD",
+      "zh": "胃食管反流病"
+    },
+    {
+      "en": "Boerhaave",
+      "zh": "自发性食管破裂（Boerhaave 综合征）"
+    },
+    {
+      "en": "Panic attack",
+      "zh": "惊恐发作"
+    }
+  ],
+  "splits": {
+    "train": {
+      "Spontaneous pneumothorax": 10162,
+      "Panic attack": 25019,
+      "Boerhaave": 15080,
+      "Unstable angina": 21244,
+      "Possible NSTEMI / STEMI": 21260,
+      "GERD": 25979,
+      "Pulmonary embolism": 27468,
+      "Stable angina": 16995,
+      "Pericarditis": 22785,
+      "Myocarditis": 11073
+    },
+    "test": {
+      "GERD": 3543,
+      "Spontaneous pneumothorax": 1343,
+      "Panic attack": 3387,
+      "Pulmonary embolism": 3679,
+      "Pericarditis": 3095,
+      "Stable angina": 2386,
+      "Possible NSTEMI / STEMI": 2911,
+      "Myocarditis": 1478,
+      "Boerhaave": 2083,
+      "Unstable angina": 2880
+    }
+  },
+  "note": "仅用于教学，不构成医疗建议。"
+}
